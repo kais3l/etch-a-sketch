@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <script src="etch_a_sketch.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>ETCH-A-SKETCH</h1>
+           
+            <h5>Draw on the grid!!</h5>
+        </header>
+        
+        <main>
+            <div name="options" class="options">
+                <div id="sliderContainer">
+                    <p>Current Grid: <span id="currVal">16</span></p>
+                    <input name="slider" id="gridVal" type="range" min="16" max="100" value="16">
+                    <button id="clear">Clear</button>
+                </div>
+
+            </div>
+
+            <div name="container" id="container">
+            </div>
+        </main>
+
+        <footer>
+            <p>Copyright &copy kais3l</p>  <img src="./img/github-mark.svg" width="30px" height="30px">
+        </footer>
+    </body>
+</html>
